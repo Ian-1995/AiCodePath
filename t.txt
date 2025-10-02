@@ -1,0 +1,13 @@
+docker run --gpus all -it --name <自訂名稱(容器)> -p <jupyter對外port>:8888 -v ${PWD}:<自訂義Docker內部的路徑> <自訂名稱(映像檔)>
+
+
+docker build -t pj-env-dockerfile .
+docker run --gpus all -it --name pj_test -p 8890:8888 -v ${PWD}:/home/workspace pj-env-dockerfile
+
+docker build .
+docker build -t="your-name/image-name" .
+docker push your-name/image-name
+docker compose 
+docker compose build
+docker-compose down
+docker-compose up --build
